@@ -6,13 +6,13 @@
 * Varun Wadhwa
 
 ## Table of Contents
-1. [KBVN-Stakeholders](https://github.com/Logwar98/-Group-2---2024/files/15383485/KBVN-Stakeholders.3.docx)
-2. [Kyle - PERSONA TEMPLATE](https://github.com/Logwar98/-Group-2---2024/files/15383492/kyle.-.PERSONA.TEMPLATE.1.docx)
+1. [KBVN - Stakeholders](https://github.com/Logwar98/-Group-2---2024/files/15383485/KBVN-Stakeholders.3.docx)
+2. [Kyle - PERSONA](https://github.com/Logwar98/-Group-2---2024/files/15383492/kyle.-.PERSONA.TEMPLATE.1.docx)
 3. [Neri - PERSONA](https://github.com/Logwar98/-Group-2---2024/files/15383496/Neri-PERSONA.1.docx)
 4. [Varun - PERSONA](https://github.com/Logwar98/-Group-2---2024/files/15383498/VARUN.persona.1.docx)
-5. [resource_needs](https://github.com/Logwar98/-Group-2---2024/files/15383533/resource_needs.8.docx)
+5. [Resource Needs](https://github.com/Logwar98/-Group-2---2024/files/15383533/resource_needs.8.docx)
 6. [Agile Gantt chart](https://github.com/Logwar98/-Group-2---2024/files/15383565/Agile.Gantt.chart.4.xlsx)
-7. [Risk_Register](https://github.com/Logwar98/-Group-2---2024/files/15410126/risk_register.pdf)
+7. [Risk Register](https://github.com/Logwar98/-Group-2---2024/files/15410126/risk_register.pdf)
 
 
 ## Group Meeting Reports
