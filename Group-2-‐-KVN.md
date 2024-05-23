@@ -20,7 +20,8 @@ Iteration 1: [Group Meeting Report 1](https://github.com/Logwar98/-Group-2---202
 
 Iteration 2: [Group Meeting Report 4 ](https://github.com/Logwar98/-Group-2---2024/files/15383612/Group.Meeting.Report.4.2.docx), [Group Meeting Report 5](https://github.com/Logwar98/-Group-2---2024/files/15383614/Group.Meeting.Report.5.1.docx), [Group Meeting Report 6](https://github.com/Logwar98/-Group-2---2024/files/15383618/Group.Meeting.Report.6.1.docx), [Group Meeting Report 7](https://github.com/Logwar98/-Group-2---2024/files/15383620/Group.Meeting.Report.7.1.docx)
 
-Iteration 3: 
+Iteration 3: [Group Meeting report 8](https://github.com/Logwar98/-Group-2---2024/files/15410429/Group.Meeting.report.8.docx)
+
 
 ## Group Progress Report
 Progress Report: Iteration 1: [Progress Report 1 - KVN](https://github.com/Logwar98/-Group-2---2024/files/15383671/Progress.Report.-.KVN.1.docx)
