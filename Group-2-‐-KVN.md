@@ -6,7 +6,7 @@
 * Varun Wadhwa
 
 ## Table of Contents
-1. [KBVN-Stakeholders (3).docx](https://github.com/Logwar98/-Group-2---2024/files/15383485/KBVN-Stakeholders.3.docx)
+1. [KBVN-Stakeholders .docx](https://github.com/Logwar98/-Group-2---2024/files/15383485/KBVN-Stakeholders.3.docx)
 2. [kyle - PERSONA TEMPLATE (1).docx](https://github.com/Logwar98/-Group-2---2024/files/15383492/kyle.-.PERSONA.TEMPLATE.1.docx)
 3. [Neri-PERSONA (1).docx](https://github.com/Logwar98/-Group-2---2024/files/15383496/Neri-PERSONA.1.docx)
 4. [VARUN persona (1).docx](https://github.com/Logwar98/-Group-2---2024/files/15383498/VARUN.persona.1.docx)
