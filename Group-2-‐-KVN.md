@@ -6,13 +6,13 @@
 * Varun Wadhwa
 
 ## Table of Contents
-1. [KBVN-Stakeholders .docx](https://github.com/Logwar98/-Group-2---2024/files/15383485/KBVN-Stakeholders.3.docx)
-2. [kyle - PERSONA TEMPLATE .docx](https://github.com/Logwar98/-Group-2---2024/files/15383492/kyle.-.PERSONA.TEMPLATE.1.docx)
-3. [Neri-PERSONA .docx](https://github.com/Logwar98/-Group-2---2024/files/15383496/Neri-PERSONA.1.docx)
-4. [VARUN persona .docx](https://github.com/Logwar98/-Group-2---2024/files/15383498/VARUN.persona.1.docx)
-5. [resource_needs .docx](https://github.com/Logwar98/-Group-2---2024/files/15383533/resource_needs.8.docx)
-6. [Agile Gantt chart .xlsx](https://github.com/Logwar98/-Group-2---2024/files/15383565/Agile.Gantt.chart.4.xlsx)
-7. [Risk_Register.pdf](https://github.com/Logwar98/-Group-2---2024/files/15410126/risk_register.pdf)
+1. [KBVN-Stakeholders](https://github.com/Logwar98/-Group-2---2024/files/15383485/KBVN-Stakeholders.3.docx)
+2. [Kyle - PERSONA TEMPLATE](https://github.com/Logwar98/-Group-2---2024/files/15383492/kyle.-.PERSONA.TEMPLATE.1.docx)
+3. [Neri - PERSONA](https://github.com/Logwar98/-Group-2---2024/files/15383496/Neri-PERSONA.1.docx)
+4. [Varun - PERSONA](https://github.com/Logwar98/-Group-2---2024/files/15383498/VARUN.persona.1.docx)
+5. [resource_needs](https://github.com/Logwar98/-Group-2---2024/files/15383533/resource_needs.8.docx)
+6. [Agile Gantt chart](https://github.com/Logwar98/-Group-2---2024/files/15383565/Agile.Gantt.chart.4.xlsx)
+7. [Risk_Register](https://github.com/Logwar98/-Group-2---2024/files/15410126/risk_register.pdf)
 
 
 ## Group Meeting Reports
