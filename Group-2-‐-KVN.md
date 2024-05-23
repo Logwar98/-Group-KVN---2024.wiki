@@ -12,6 +12,7 @@
 4. [VARUN persona (1).docx](https://github.com/Logwar98/-Group-2---2024/files/15383498/VARUN.persona.1.docx)
 5. [resource_needs (8).docx](https://github.com/Logwar98/-Group-2---2024/files/15383533/resource_needs.8.docx)
 6. [Agile Gantt chart (4).xlsx](https://github.com/Logwar98/-Group-2---2024/files/15383565/Agile.Gantt.chart.4.xlsx)
+7. [Risk Register
 
 ## Group Meeting Reports
 Iteration 1: [Group Meeting Report 1 (2).docx](https://github.com/Logwar98/-Group-2---2024/files/15383622/Group.Meeting.Report.1.2.docx), [Group Meeting Report 2 (1).docx](https://github.com/Logwar98/-Group-2---2024/files/15383606/Group.Meeting.Report.2.1.docx), [Group Meeting Report 3 (1).docx](https://github.com/Logwar98/-Group-2---2024/files/15383611/Group.Meeting.Report.3.1.docx)
