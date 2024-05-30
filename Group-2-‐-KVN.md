@@ -28,4 +28,4 @@ Progress Report: Iteration 1: [Progress Report 1 - KVN](https://github.com/Logwa
 
 Progress Report: Iteration 2: [Progress Report 2 - KVN](https://github.com/Logwar98/-Group-2---2024/files/15383667/Progress.Report-2.1.docx)
 
-Progress Report: Iteration 3:
+Progress Report: Iteration 3: [Progress Report 3 - KVN](https://github.com/Logwar98/-Group-KVN---2024/files/15492682/Progress.Report.3.docx)
