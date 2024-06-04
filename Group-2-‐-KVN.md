@@ -11,7 +11,7 @@
 3. [Neri I.J. West - PERSONA](https://github.com/Logwar98/-Group-2---2024/files/15383496/Neri-PERSONA.1.docx)
 4. [Varun Wadhwa - PERSONA](https://github.com/Logwar98/-Group-2---2024/files/15383498/VARUN.persona.1.docx)
 5. [Resource Needs](https://github.com/Logwar98/-Group-2---2024/files/15383533/resource_needs.8.docx)
-6. [Agile Gantt chart](https://github.com/Logwar98/-Group-2---2024/files/15383565/Agile.Gantt.chart.4.xlsx)
+6. [Agile Gantt chart](https://github.com/user-attachments/files/15541237/Agile.Gantt.chart.complete.xlsx)
 7. [Risk Register](https://github.com/Logwar98/-Group-2---2024/files/15410126/risk_register.pdf)
 8. [User Acceptance Tests - KVN.xlsx](https://github.com/Logwar98/-Group-KVN---2024/files/15492684/User.Acceptance.Tests.-.KVN.xlsx)
 
